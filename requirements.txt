@@ -1,0 +1,8 @@
+#libraries that are imported
+*
+pandas 
+streamlit
+bcrypt
+requests
+groq
+pytest
