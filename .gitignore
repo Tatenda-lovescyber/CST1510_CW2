@@ -10,7 +10,6 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
-requirements.txt
 __pycache__/
 *.db
 secrets.toml
